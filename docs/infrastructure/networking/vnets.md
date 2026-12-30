@@ -26,7 +26,7 @@ When you create an account, MyCloud provides a default VNet:
 |-------|---------|
 | Name | production-network |
 | Region | us-east-1 |
-| Address Space | 10.1.0.0/16 |
+| Address Space | 10.1.0.999/16 |
 
 4. Add subnets:
    - **Subnet Name**: web-tier
