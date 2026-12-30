@@ -20,11 +20,11 @@ Create and launch your first MyCloud virtual machine.
 
 Select an operating system:
 
-- **Ubuntu 22.04 LTS** - Recommended for most workloads
-- **Ubuntu 20.04 LTS** - For older compatibility
-- **Debian 11** - Lightweight alternative
-- **CentOS 8** - Enterprise Linux
-- **Windows Server 2022** - Windows workloads
+- **Ubuntu 26.04 LTS** - Recommended for most workloads
+- **Ubuntu 22.04 LTS** - For older compatibility
+- **Debian 13** - Lightweight alternative
+- **CentOS 9** - Enterprise Linux
+- **Windows Server 2025** - Windows workloads
 
 For this example, choose **Ubuntu 22.04 LTS**.
 
